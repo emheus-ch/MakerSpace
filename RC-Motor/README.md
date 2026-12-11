@@ -5,7 +5,7 @@ This project allows to build radio controlled vehicles with a generic base set o
 The project was designed using https://app.cirkitdesigner.com/. It is intended to be developed there and this repository serves as a backup and history, as the app doesn't provide any versioning.
 
 Find the project under this link:
-https://app.cirkitdesigner.com/project/439c4bb6-223c-4504-a517-f85c164abab8
+https://app.cirkitdesigner.com/project/9f90a772-1e68-4a41-b208-acd44db1c48e
 
 # Contribute
 To contribute:
